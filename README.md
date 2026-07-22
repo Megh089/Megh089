@@ -57,7 +57,7 @@ YOLOv8 model detecting and classifying **26 plant diseases** from drone video, e
 
 ## 💼 Experience
 
-**Freelance Web Designer** · Self-employed, remote · *Jan 2023 – Present*
+**Freelance Web Designer** · Self-employed, remote · *Jan 2024 – Feb 2026*
 Building and maintaining client websites end to end — HTML, modern CSS, JavaScript, responsive layouts — with input validation and secure form handling aligned to OWASP Top 10. Three years of running scope, deadlines, and clients with no management layer.
 
 **Front Desk Assistant** · First Choice Medical Center · *Sep 2022 – Feb 2023*
